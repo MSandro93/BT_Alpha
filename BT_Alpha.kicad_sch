@@ -15698,7 +15698,7 @@
 		)
 		(uuid "f60c13fb-ab5c-4ca9-b1ee-25fa1d7b903b")
 	)
-	(text "Analog Suppl DAC"
+	(text "Analog Supply DAC"
 		(exclude_from_sim no)
 		(at 98.552 166.37 0)
 		(effects
@@ -20131,14 +20131,14 @@
 		)
 	)
 	(label "L_OUT"
-		(at 30.48 250.19 180)
+		(at 27.94 252.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "0b24e546-4620-49ac-9fd2-a268ffae1464")
+		(uuid "06a0e489-25f9-48bb-ae40-8be184f7730c")
 	)
 	(label "FB_+3V3"
 		(at 123.19 265.43 0)
@@ -20260,6 +20260,16 @@
 		)
 		(uuid "54e3806b-38b8-4586-8b85-e2febbfe88f1")
 	)
+	(label "R_OUT"
+		(at 27.94 255.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "56469d78-2455-42b7-b060-1620cb9561e5")
+	)
 	(label "BT_EN"
 		(at 111.76 114.3 180)
 		(effects
@@ -20289,6 +20299,16 @@
 			(justify right bottom)
 		)
 		(uuid "6c3a0cac-c6f6-4c64-81ec-47cc719b417b")
+	)
+	(label "R_IN"
+		(at 26.67 250.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "717826dd-2068-444b-a3cc-2facd8d03d87")
 	)
 	(label "ESP_TXD0"
 		(at 113.03 71.12 180)
@@ -20340,16 +20360,6 @@
 		)
 		(uuid "91f025c4-458c-4586-a715-55cfdadaab25")
 	)
-	(label "R_IN"
-		(at 30.48 252.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "933bbbf6-31f8-42a0-a809-848d0c63379e")
-	)
 	(label "OUT_R_CON"
 		(at 351.79 59.69 0)
 		(effects
@@ -20379,26 +20389,6 @@
 			(justify left bottom)
 		)
 		(uuid "a3b7be20-2a59-43cf-8500-69d9df2a57d2")
-	)
-	(label "L_IN"
-		(at 30.48 255.27 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a70551b0-b54a-475d-b562-1ac5574c72ab")
-	)
-	(label "R_OUT"
-		(at 30.48 247.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b0eb81c2-3cf1-435d-a41a-c382e6994bed")
 	)
 	(label "OUT_L"
 		(at 189.23 52.07 0)
@@ -20499,6 +20489,16 @@
 			(justify left bottom)
 		)
 		(uuid "e7554491-0b4d-4765-ba3c-42fae1974e99")
+	)
+	(label "L_IN"
+		(at 26.67 247.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e764f878-60e4-4070-b2fe-439ed5d76f3f")
 	)
 	(label "DAC_MCLK_EN"
 		(at 113.03 124.46 180)
