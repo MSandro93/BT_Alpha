@@ -14232,7 +14232,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -12.7 13.462 0)
+				(at -12.7 13.208 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -14243,7 +14243,7 @@
 				)
 			)
 			(property "Value" "TLVM23615RDNR"
-				(at -12.7 -17.78 0)
+				(at -12.7 -17.526 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -14265,7 +14265,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/Ds/TLVM236xx.pdf"
+			(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/ds/TLVM236xx.pdf"
 				(at 7.366 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14276,19 +14276,8 @@
 					)
 				)
 			)
-			(property "Description" "3V to 36V Input, 1V to 6V Output, 1.5A, Synchronous Buck Converter Power Module"
+			(property "Description" "Buck Converter Power Module Synchronous 36V Uin 1.5A Io"
 				(at 7.366 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Texas Instruments"
-				(at -1.778 -23.368 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -14331,6 +14320,72 @@
 					)
 				)
 			)
+			(property "Rated Current" "1.5A"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Rated Current [A]" "1.5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "RoHS" "Yes"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage [V]" "36"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "36V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "TLVM23615RDNR_1_0_0"
 				(rectangle
 					(start -12.7 12.7)
@@ -14344,19 +14399,19 @@
 					)
 				)
 				(pin output line
-					(at -15.24 -8.89 0)
+					(at -15.24 -2.54 0)
 					(length 2.54)
 					(name "PGOOD"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14367,14 +14422,14 @@
 					(name "EN"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14385,14 +14440,14 @@
 					(name "VIN"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14403,14 +14458,14 @@
 					(name "SW"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14421,32 +14476,32 @@
 					(name "BOOT"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "7"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin output line
-					(at -15.24 3.81 0)
+					(at -15.24 5.08 0)
 					(length 2.54)
 					(name "VCC"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "8"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14457,14 +14512,14 @@
 					(name "FB"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "9"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14475,14 +14530,14 @@
 					(name "GND"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "10"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14495,14 +14550,14 @@
 					(name "VOUT"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -14513,32 +14568,32 @@
 					(name "SW_2"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "6"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -15.24 -3.81 0)
+					(at -15.24 0 0)
 					(length 2.54)
 					(name "RT"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "11"
 						(effects
 							(font
-								(size 1.016 1.016)
+								(size 1.27 1.27)
 							)
 						)
 					)
@@ -15313,7 +15368,7 @@
 	)
 	(text "f_SW = 400kHZ"
 		(exclude_from_sim no)
-		(at 80.518 254.508 0)
+		(at 90.678 254.508 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15323,7 +15378,7 @@
 	)
 	(text "0.183A"
 		(exclude_from_sim no)
-		(at 33.274 238.506 0)
+		(at 39.624 239.776 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15384,20 +15439,9 @@
 		)
 		(uuid "77d2141d-4733-4e07-af8d-9aade54a4d51")
 	)
-	(text "BT_EN"
-		(exclude_from_sim no)
-		(at 219.964 123.698 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7820eb66-714b-4ca1-9cbd-78480932fb4a")
-	)
 	(text "P=2.19W"
 		(exclude_from_sim no)
-		(at 85.852 240.792 0)
+		(at 96.012 240.792 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15407,7 +15451,7 @@
 	)
 	(text "552mA"
 		(exclude_from_sim no)
-		(at 165.1 234.696 0)
+		(at 167.64 234.696 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15428,7 +15472,7 @@
 	)
 	(text "1.5A"
 		(exclude_from_sim no)
-		(at 107.188 254 0)
+		(at 117.348 254 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -15440,7 +15484,7 @@
 	)
 	(text "η@552mA = 85%"
 		(exclude_from_sim no)
-		(at 109.982 231.648 0)
+		(at 117.348 231.902 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -15532,7 +15576,7 @@
 	)
 	(text "f_SW = 400kHZ"
 		(exclude_from_sim no)
-		(at 216.662 254.254 0)
+		(at 216.662 250.698 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15553,7 +15597,7 @@
 	)
 	(text "Uo_max = 3.460V\nUo_nom = 3.378V\nUo_min = 3.297V"
 		(exclude_from_sim no)
-		(at 143.256 242.316 0)
+		(at 146.812 243.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15612,19 +15656,9 @@
 		)
 		(uuid "b3e1f103-9f4d-4887-97ef-5e8f2f4f512f")
 	)
-	(text "TLV2888"
-		(exclude_from_sim no)
-		(at 290.83 34.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c47c5682-c855-46b4-a0e6-d6b494b865d9")
-	)
 	(text "P=1.87W"
 		(exclude_from_sim no)
-		(at 129.286 250.698 0)
+		(at 139.446 250.698 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15723,22 +15757,28 @@
 		(uuid "f8e978d2-b9a5-415a-b2f0-c898798924f0")
 	)
 	(junction
-		(at 48.26 242.57)
+		(at 59.69 242.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02f25f7d-6e58-482d-8219-91eff8dd8998")
+	)
+	(junction
+		(at 384.81 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b23c3a5-cb5a-445b-8f7d-c2869be69a22")
+	)
+	(junction
+		(at 26.67 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d9d3765-9faf-4028-b533-263c744313d4")
 	)
 	(junction
 		(at 361.95 190.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c88cef7-3ca5-473c-bdc6-d76ff63583e3")
-	)
-	(junction
-		(at 90.17 242.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f8853d4-0143-4aaf-bb8d-5abd9995a99c")
 	)
 	(junction
 		(at 182.88 191.77)
@@ -15783,7 +15823,7 @@
 		(uuid "4881bbcd-43db-4b83-a43a-bb2d9e775069")
 	)
 	(junction
-		(at 133.35 265.43)
+		(at 143.51 265.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4c6e9239-34eb-4427-b1b1-f10036abe157")
@@ -15819,7 +15859,7 @@
 		(uuid "5aea7018-a5c8-4641-8288-85d2a1d8c7bb")
 	)
 	(junction
-		(at 160.02 252.73)
+		(at 162.56 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b25be0e-ae12-4c19-8c93-516d07cb2c05")
@@ -15849,7 +15889,7 @@
 		(uuid "64c9efb3-3d9b-4548-84fc-679860c7fca3")
 	)
 	(junction
-		(at 133.35 252.73)
+		(at 143.51 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6684c86f-013a-4027-aa03-2adee5f7cf08")
@@ -15859,6 +15899,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7078517e-7c90-4545-996c-5e08ae18a00f")
+	)
+	(junction
+		(at 373.38 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72ec399c-957e-463a-a3f4-9ee9b81e596e")
 	)
 	(junction
 		(at 238.76 71.12)
@@ -15939,13 +15985,7 @@
 		(uuid "a1222acd-da8d-4bcd-93dc-0af7dc0de9b8")
 	)
 	(junction
-		(at 224.79 242.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a1d00752-dc9f-4914-ad2d-18015f0e8007")
-	)
-	(junction
-		(at 59.69 242.57)
+		(at 69.85 242.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2205803-2c4c-4885-8b9e-23b33d4db42c")
@@ -15993,12 +16033,6 @@
 		(uuid "b9c522d4-e584-4375-b67e-089acda15822")
 	)
 	(junction
-		(at 119.38 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bf3350fc-cd09-4299-9072-79140fc7a0da")
-	)
-	(junction
 		(at 157.48 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16023,7 +16057,7 @@
 		(uuid "d88e5067-8d36-48ff-a5f0-1a7e2b0c92e1")
 	)
 	(junction
-		(at 147.32 252.73)
+		(at 152.4 252.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec1ed94c-2405-4c40-8b69-ac8cfe3adde2")
@@ -16047,6 +16081,12 @@
 		(uuid "fb7a0725-6645-4b1e-8dc6-5369b4d1b87a")
 	)
 	(junction
+		(at 38.1 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe0365e2-d287-48a0-b2e6-b59d8d17de31")
+	)
+	(junction
 		(at 111.76 191.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -16057,7 +16097,7 @@
 		(uuid "15eab617-7129-44f9-8b34-edee91430f1a")
 	)
 	(no_connect
-		(at 123.19 247.65)
+		(at 133.35 247.65)
 		(uuid "17f88d96-a83e-4694-bfc2-d8f99ae41467")
 	)
 	(no_connect
@@ -16077,7 +16117,7 @@
 		(uuid "4c34571d-8a84-4b6a-a0c0-2ce8a0742cea")
 	)
 	(no_connect
-		(at 92.71 261.62)
+		(at 102.87 261.62)
 		(uuid "50fa4ba1-4152-4d21-9247-85e193352f72")
 	)
 	(no_connect
@@ -16093,7 +16133,7 @@
 		(uuid "6f896199-aab7-4a3c-be85-9f3a293237c4")
 	)
 	(no_connect
-		(at 123.19 242.57)
+		(at 133.35 242.57)
 		(uuid "6ff7b391-01be-4c4a-8273-f932b0635a43")
 	)
 	(no_connect
@@ -16125,7 +16165,7 @@
 		(uuid "9e48add3-1007-43df-bd9d-5589eac80f47")
 	)
 	(no_connect
-		(at 123.19 245.11)
+		(at 133.35 245.11)
 		(uuid "a1772730-6b62-460b-aa07-5cf7f3897094")
 	)
 	(no_connect
@@ -16135,6 +16175,10 @@
 	(no_connect
 		(at 93.98 111.76)
 		(uuid "e538780b-ef05-42f3-a5c5-d4b80a954615")
+	)
+	(no_connect
+		(at 93.98 124.46)
+		(uuid "e66a6cc9-5dbf-4925-a57b-b6e01ddbc63b")
 	)
 	(no_connect
 		(at 93.98 73.66)
@@ -16416,7 +16460,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 256.54) (xy 80.01 261.62)
+			(xy 90.17 256.54) (xy 90.17 261.62)
 		)
 		(stroke
 			(width 0)
@@ -16446,7 +16490,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 245.11) (xy 33.02 245.11)
+			(xy 20.32 245.11) (xy 55.88 245.11)
 		)
 		(stroke
 			(width 0)
@@ -16596,6 +16640,16 @@
 	)
 	(wire
 		(pts
+			(xy 361.95 190.5) (xy 373.38 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1991d34c-6f1b-4888-b694-32161ba42f03")
+	)
+	(wire
+		(pts
 			(xy 119.38 148.59) (xy 327.66 148.59)
 		)
 		(stroke
@@ -16636,7 +16690,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 265.43) (xy 90.17 278.13)
+			(xy 100.33 265.43) (xy 100.33 278.13)
 		)
 		(stroke
 			(width 0)
@@ -16646,7 +16700,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 245.11) (xy 33.02 278.13)
+			(xy 55.88 245.11) (xy 55.88 278.13)
 		)
 		(stroke
 			(width 0)
@@ -16676,23 +16730,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 252.73) (xy 160.02 261.62)
+			(xy 162.56 252.73) (xy 162.56 261.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1d809df0-0893-4cd7-887e-7cb8325f40ee")
-	)
-	(wire
-		(pts
-			(xy 119.38 124.46) (xy 232.41 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e79a281-454a-4c89-b6b2-ef325100d8d4")
 	)
 	(polyline
 		(pts
@@ -16736,7 +16780,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 242.57) (xy 48.26 242.57)
+			(xy 53.34 242.57) (xy 59.69 242.57)
 		)
 		(stroke
 			(width 0)
@@ -16764,6 +16808,26 @@
 		)
 		(uuid "26b235ab-c33e-4a4e-aeee-22fde8fd9dc4")
 	)
+	(wire
+		(pts
+			(xy 88.9 245.11) (xy 102.87 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26b3373c-f2cf-4e01-8bf3-e357cbb94954")
+	)
+	(wire
+		(pts
+			(xy 48.26 269.24) (xy 48.26 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26eb2c25-0089-494a-9137-92ba601f5191")
+	)
 	(polyline
 		(pts
 			(xy 238.76 121.92) (xy 250.063 121.92)
@@ -16786,7 +16850,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 256.54) (xy 80.01 256.54)
+			(xy 102.87 256.54) (xy 90.17 256.54)
 		)
 		(stroke
 			(width 0)
@@ -16847,7 +16911,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 269.24) (xy 160.02 278.13)
+			(xy 162.56 269.24) (xy 162.56 278.13)
 		)
 		(stroke
 			(width 0)
@@ -16897,16 +16961,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 245.11) (xy 224.79 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3236bbab-12df-444b-979c-c83706cda169")
-	)
-	(wire
-		(pts
 			(xy 157.48 78.74) (xy 161.29 78.74)
 		)
 		(stroke
@@ -16938,7 +16992,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 252.73) (xy 160.02 252.73)
+			(xy 152.4 252.73) (xy 162.56 252.73)
 		)
 		(stroke
 			(width 0)
@@ -16968,7 +17022,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 233.68) (xy 160.02 252.73)
+			(xy 162.56 233.68) (xy 162.56 252.73)
 		)
 		(stroke
 			(width 0)
@@ -16978,7 +17032,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 265.43) (xy 133.35 265.43)
+			(xy 133.35 265.43) (xy 143.51 265.43)
 		)
 		(stroke
 			(width 0)
@@ -17058,7 +17112,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 269.24) (xy 69.85 278.13)
+			(xy 80.01 269.24) (xy 80.01 278.13)
 		)
 		(stroke
 			(width 0)
@@ -17118,16 +17172,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 124.46) (xy 119.38 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44fba8af-b539-422d-8c89-ea99d0a527aa")
-	)
-	(wire
-		(pts
 			(xy 44.45 210.82) (xy 55.88 210.82)
 		)
 		(stroke
@@ -17138,7 +17182,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 252.73) (xy 133.35 252.73)
+			(xy 133.35 252.73) (xy 143.51 252.73)
 		)
 		(stroke
 			(width 0)
@@ -17168,7 +17212,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 256.54) (xy 214.63 261.62)
+			(xy 214.63 252.73) (xy 214.63 261.62)
 		)
 		(stroke
 			(width 0)
@@ -17228,16 +17272,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 245.11) (xy 224.79 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a9236d8-3137-42e5-8193-f3c0269d90c6")
-	)
-	(wire
-		(pts
 			(xy 143.51 191.77) (xy 143.51 193.04)
 		)
 		(stroke
@@ -17278,7 +17312,7 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 205.74) (xy 361.95 204.47)
+			(xy 361.95 229.87) (xy 361.95 204.47)
 		)
 		(stroke
 			(width 0)
@@ -17357,6 +17391,16 @@
 		)
 		(uuid "5384c183-2ceb-41c9-9d5c-77cccb078475")
 	)
+	(wire
+		(pts
+			(xy 20.32 255.27) (xy 33.02 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "558ca742-cdb9-47a9-b205-0d4d318f58b4")
+	)
 	(polyline
 		(pts
 			(xy 230.505 184.912) (xy 230.505 195.072)
@@ -17369,16 +17413,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 124.46) (xy 113.03 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58ff40b1-c20c-4d60-a739-cbe177bc1136")
-	)
-	(wire
-		(pts
 			(xy 238.76 35.56) (xy 238.76 39.37)
 		)
 		(stroke
@@ -17386,6 +17420,26 @@
 			(type default)
 		)
 		(uuid "595f4751-432b-438c-af1e-4964f6de4860")
+	)
+	(wire
+		(pts
+			(xy 38.1 257.81) (xy 38.1 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ae90f05-ad55-4a0e-b658-bc037f724670")
+	)
+	(wire
+		(pts
+			(xy 373.38 223.52) (xy 373.38 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af44b6a-bdff-4169-945c-1fa3a541dc8b")
 	)
 	(wire
 		(pts
@@ -17460,7 +17514,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 242.57) (xy 224.79 242.57)
+			(xy 194.31 242.57) (xy 227.33 242.57)
 		)
 		(stroke
 			(width 0)
@@ -17477,6 +17531,16 @@
 			(type default)
 		)
 		(uuid "610ea4bb-ed5e-4829-b3e8-3a02a729f87a")
+	)
+	(wire
+		(pts
+			(xy 26.67 270.51) (xy 26.67 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "616ecf04-f7cc-4d47-b2db-29374a18d0d5")
 	)
 	(wire
 		(pts
@@ -17600,6 +17664,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 190.5) (xy 398.78 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d5886da-0c75-4cd5-abdd-b3aeae7fd8cc")
+	)
+	(wire
+		(pts
 			(xy 361.95 153.67) (xy 361.95 158.75)
 		)
 		(stroke
@@ -17620,7 +17694,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 248.92) (xy 204.47 261.62)
+			(xy 204.47 247.65) (xy 204.47 261.62)
 		)
 		(stroke
 			(width 0)
@@ -17630,7 +17704,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 248.92) (xy 69.85 261.62)
+			(xy 80.01 248.92) (xy 80.01 261.62)
 		)
 		(stroke
 			(width 0)
@@ -17640,7 +17714,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 267.97) (xy 133.35 265.43)
+			(xy 143.51 267.97) (xy 143.51 265.43)
 		)
 		(stroke
 			(width 0)
@@ -17660,7 +17734,7 @@
 	)
 	(polyline
 		(pts
-			(xy 33.02 241.3) (xy 34.29 242.57)
+			(xy 39.37 241.3) (xy 40.64 242.57)
 		)
 		(stroke
 			(width 0)
@@ -17710,6 +17784,16 @@
 	)
 	(wire
 		(pts
+			(xy 20.32 252.73) (xy 33.02 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77772468-0b98-4bb7-a577-d4fbc68416f2")
+	)
+	(wire
+		(pts
 			(xy 27.94 156.21) (xy 31.75 156.21)
 		)
 		(stroke
@@ -17730,7 +17814,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 248.92) (xy 69.85 248.92)
+			(xy 102.87 248.92) (xy 80.01 248.92)
 		)
 		(stroke
 			(width 0)
@@ -17747,6 +17831,16 @@
 			(type default)
 		)
 		(uuid "79dd09ee-accd-4972-91f1-4f0b897657b4")
+	)
+	(wire
+		(pts
+			(xy 48.26 257.81) (xy 48.26 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79f3db7f-89b3-4abe-aa2f-2e48321137d3")
 	)
 	(polyline
 		(pts
@@ -17770,17 +17864,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 245.11) (xy 90.17 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c084c2b-2b2a-4dab-b9c6-a155ebc44818")
-	)
-	(wire
-		(pts
-			(xy 119.38 114.3) (xy 119.38 124.46)
+			(xy 119.38 114.3) (xy 119.38 148.59)
 		)
 		(stroke
 			(width 0)
@@ -17817,6 +17901,16 @@
 			(type default)
 		)
 		(uuid "80a763bc-f804-4d38-9727-0d073367dafa")
+	)
+	(wire
+		(pts
+			(xy 377.19 223.52) (xy 373.38 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81335d2b-484c-4844-84b3-a040b890ab4d")
 	)
 	(polyline
 		(pts
@@ -17870,7 +17964,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 242.57) (xy 48.26 261.62)
+			(xy 59.69 242.57) (xy 59.69 261.62)
 		)
 		(stroke
 			(width 0)
@@ -17940,7 +18034,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 185.42) (xy 327.66 205.74)
+			(xy 327.66 185.42) (xy 327.66 229.87)
 		)
 		(stroke
 			(width 0)
@@ -17990,7 +18084,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 233.68) (xy 48.26 242.57)
+			(xy 59.69 233.68) (xy 59.69 242.57)
 		)
 		(stroke
 			(width 0)
@@ -18020,7 +18114,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 278.13) (xy 133.35 275.59)
+			(xy 143.51 278.13) (xy 143.51 275.59)
 		)
 		(stroke
 			(width 0)
@@ -18101,6 +18195,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 270.51) (xy 38.1 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eb45745-cd1d-42bc-9f7c-fbf41b01f7d4")
+	)
+	(wire
+		(pts
 			(xy 106.68 191.77) (xy 111.76 191.77)
 		)
 		(stroke
@@ -18151,16 +18255,6 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 250.19) (xy 30.48 250.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91db1b06-e46b-432d-ad1b-e9b84bb281d5")
-	)
-	(wire
-		(pts
 			(xy 156.21 191.77) (xy 158.75 191.77)
 		)
 		(stroke
@@ -18191,7 +18285,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 252.73) (xy 147.32 261.62)
+			(xy 152.4 252.73) (xy 152.4 261.62)
 		)
 		(stroke
 			(width 0)
@@ -18211,7 +18305,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 269.24) (xy 59.69 278.13)
+			(xy 69.85 269.24) (xy 69.85 278.13)
 		)
 		(stroke
 			(width 0)
@@ -18228,16 +18322,6 @@
 			(type default)
 		)
 		(uuid "95a18331-3636-42c4-aec9-2d59ba01c4fc")
-	)
-	(wire
-		(pts
-			(xy 361.95 190.5) (xy 377.19 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96374529-812e-4700-abb3-0399f3fadc4c")
 	)
 	(wire
 		(pts
@@ -18311,6 +18395,16 @@
 	)
 	(wire
 		(pts
+			(xy 20.32 247.65) (xy 33.02 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9da349a0-b86f-4d85-8160-f28719ee5441")
+	)
+	(wire
+		(pts
 			(xy 111.76 191.77) (xy 114.3 191.77)
 		)
 		(stroke
@@ -18339,6 +18433,26 @@
 			(type default)
 		)
 		(uuid "9e53eb9f-2068-48c9-8c23-ab26378947cd")
+	)
+	(wire
+		(pts
+			(xy 26.67 257.81) (xy 26.67 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e95f3ef-054e-4b20-845f-e59061aa3b3c")
+	)
+	(wire
+		(pts
+			(xy 215.9 245.11) (xy 227.33 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f19a2d2-1110-44d3-ade1-680eaec7854a")
 	)
 	(polyline
 		(pts
@@ -18483,7 +18597,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 242.57) (xy 90.17 242.57)
+			(xy 69.85 242.57) (xy 102.87 242.57)
 		)
 		(stroke
 			(width 0)
@@ -18524,7 +18638,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 248.92) (xy 204.47 248.92)
+			(xy 227.33 247.65) (xy 204.47 247.65)
 		)
 		(stroke
 			(width 0)
@@ -18584,7 +18698,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 269.24) (xy 147.32 278.13)
+			(xy 152.4 269.24) (xy 152.4 278.13)
 		)
 		(stroke
 			(width 0)
@@ -18594,7 +18708,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 256.54) (xy 214.63 256.54)
+			(xy 227.33 252.73) (xy 214.63 252.73)
 		)
 		(stroke
 			(width 0)
@@ -18794,13 +18908,23 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 278.13) (xy 80.01 269.24)
+			(xy 90.17 278.13) (xy 90.17 269.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bb702795-a7c2-4ce0-aef7-ffd362480553")
+	)
+	(wire
+		(pts
+			(xy 384.81 200.66) (xy 384.81 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb831d72-347e-44aa-99d7-2ce7ee2616aa")
 	)
 	(wire
 		(pts
@@ -18874,7 +18998,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 242.57) (xy 59.69 242.57)
+			(xy 59.69 242.57) (xy 69.85 242.57)
 		)
 		(stroke
 			(width 0)
@@ -18894,7 +19018,7 @@
 	)
 	(polyline
 		(pts
-			(xy 160.02 233.68) (xy 161.29 234.95)
+			(xy 162.56 233.68) (xy 163.83 234.95)
 		)
 		(stroke
 			(width 0)
@@ -19004,6 +19128,16 @@
 		)
 		(uuid "cc5e60b2-9a89-4ae3-ad1b-2c3cfe80cbd3")
 	)
+	(wire
+		(pts
+			(xy 219.71 124.46) (xy 232.41 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc973bc8-c325-4a6f-9c91-296637ba0449")
+	)
 	(polyline
 		(pts
 			(xy 248.92 116.84) (xy 251.333 116.84)
@@ -19016,7 +19150,7 @@
 	)
 	(polyline
 		(pts
-			(xy 158.75 234.95) (xy 160.02 233.68)
+			(xy 161.29 234.95) (xy 162.56 233.68)
 		)
 		(stroke
 			(width 0)
@@ -19057,16 +19191,6 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 247.65) (xy 30.48 247.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1915083-6162-45a2-bbbe-f2902ac3b780")
-	)
-	(wire
-		(pts
 			(xy 361.95 176.53) (xy 361.95 177.8)
 		)
 		(stroke
@@ -19087,7 +19211,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 269.24) (xy 48.26 278.13)
+			(xy 59.69 269.24) (xy 59.69 278.13)
 		)
 		(stroke
 			(width 0)
@@ -19107,7 +19231,7 @@
 	)
 	(polyline
 		(pts
-			(xy 34.29 242.57) (xy 33.02 243.84)
+			(xy 40.64 242.57) (xy 39.37 243.84)
 		)
 		(stroke
 			(width 0)
@@ -19177,7 +19301,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 265.43) (xy 133.35 262.89)
+			(xy 143.51 265.43) (xy 143.51 262.89)
 		)
 		(stroke
 			(width 0)
@@ -19194,6 +19318,16 @@
 			(type default)
 		)
 		(uuid "d902972b-4029-4a05-9e75-4b58def86e1e")
+	)
+	(wire
+		(pts
+			(xy 384.81 214.63) (xy 384.81 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da9e68ca-3f48-420e-88cc-ecd1953a0264")
 	)
 	(wire
 		(pts
@@ -19338,6 +19472,16 @@
 	)
 	(wire
 		(pts
+			(xy 384.81 214.63) (xy 398.78 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2d5961a-9493-4c0e-a452-c14e7a374170")
+	)
+	(wire
+		(pts
 			(xy 60.96 124.46) (xy 63.5 124.46)
 		)
 		(stroke
@@ -19378,17 +19522,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 255.27) (xy 30.48 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e448cbcb-36ca-4e9c-bfac-a355e9f4dcc0")
-	)
-	(wire
-		(pts
-			(xy 133.35 252.73) (xy 147.32 252.73)
+			(xy 143.51 252.73) (xy 152.4 252.73)
 		)
 		(stroke
 			(width 0)
@@ -19408,7 +19542,17 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 265.43) (xy 90.17 265.43)
+			(xy 384.81 209.55) (xy 384.81 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e52dca8a-99a3-443d-b342-d2fa949dc17a")
+	)
+	(wire
+		(pts
+			(xy 102.87 265.43) (xy 100.33 265.43)
 		)
 		(stroke
 			(width 0)
@@ -19448,33 +19592,23 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 252.73) (xy 20.32 252.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e87e2c87-d141-4e03-974e-d98016c1e3f0")
-	)
-	(wire
-		(pts
-			(xy 90.17 242.57) (xy 92.71 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e935051b-4e3b-4ace-bd56-dee36aad6f6e")
-	)
-	(wire
-		(pts
-			(xy 20.32 242.57) (xy 35.56 242.57)
+			(xy 20.32 242.57) (xy 45.72 242.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e96df5a8-2055-47ac-aa89-ffe499fbe7c6")
+	)
+	(wire
+		(pts
+			(xy 20.32 250.19) (xy 33.02 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea2de7b5-8520-4516-be47-c08993e28ab0")
 	)
 	(wire
 		(pts
@@ -19558,7 +19692,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 242.57) (xy 59.69 261.62)
+			(xy 69.85 242.57) (xy 69.85 261.62)
 		)
 		(stroke
 			(width 0)
@@ -19608,13 +19742,13 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 242.57) (xy 227.33 242.57)
+			(xy 20.32 257.81) (xy 48.26 257.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f55e0b60-7e76-44d8-96d3-a51e853ac856")
+		(uuid "f62882ae-e0fc-47bf-9e49-4a27d7d82dad")
 	)
 	(wire
 		(pts
@@ -19658,16 +19792,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 245.11) (xy 90.17 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f925a0b0-d5be-4f47-a107-135e59a2b2ce")
-	)
-	(wire
-		(pts
 			(xy 97.79 44.45) (xy 97.79 43.18)
 		)
 		(stroke
@@ -19675,6 +19799,16 @@
 			(type default)
 		)
 		(uuid "f936065e-f4b3-466c-860a-af439da8bf42")
+	)
+	(wire
+		(pts
+			(xy 384.81 229.87) (xy 384.81 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f96b9c29-efcb-4e02-ad50-6b7f32c3670a")
 	)
 	(wire
 		(pts
@@ -19698,7 +19832,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 255.27) (xy 133.35 252.73)
+			(xy 143.51 255.27) (xy 143.51 252.73)
 		)
 		(stroke
 			(width 0)
@@ -19951,7 +20085,7 @@
 		)
 	)
 	(image
-		(at 103.505 276.86)
+		(at 120.015 276.86)
 		(scale 0.482593)
 		(uuid "c046687e-917f-4509-b974-2c99038e438a")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAZgAAAEJCAIAAAAmY6bkAAAAA3NCSVQICAjb4U/gAAAgAElEQVR4"
@@ -20131,17 +20265,17 @@
 		)
 	)
 	(label "L_OUT"
-		(at 27.94 252.73 180)
+		(at 26.67 252.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "06a0e489-25f9-48bb-ae40-8be184f7730c")
 	)
 	(label "FB_+3V3"
-		(at 123.19 265.43 0)
+		(at 133.35 265.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20261,16 +20395,16 @@
 		(uuid "54e3806b-38b8-4586-8b85-e2febbfe88f1")
 	)
 	(label "R_OUT"
-		(at 27.94 255.27 180)
+		(at 26.67 255.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "56469d78-2455-42b7-b060-1620cb9561e5")
 	)
-	(label "BT_EN"
+	(label "BT_EN_PP"
 		(at 111.76 114.3 180)
 		(effects
 			(font
@@ -20301,12 +20435,12 @@
 		(uuid "6c3a0cac-c6f6-4c64-81ec-47cc719b417b")
 	)
 	(label "R_IN"
-		(at 26.67 250.19 180)
+		(at 26.67 250.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "717826dd-2068-444b-a3cc-2facd8d03d87")
 	)
@@ -20360,6 +20494,16 @@
 		)
 		(uuid "91f025c4-458c-4586-a715-55cfdadaab25")
 	)
+	(label "BT_EN"
+		(at 219.71 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9af6a834-5677-48e9-a36f-a74ca2bc5a20")
+	)
 	(label "OUT_R_CON"
 		(at 351.79 59.69 0)
 		(effects
@@ -20390,6 +20534,16 @@
 		)
 		(uuid "a3b7be20-2a59-43cf-8500-69d9df2a57d2")
 	)
+	(label "KL15"
+		(at 220.98 245.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b737cee5-abc0-40ea-8b30-b25eeb04c3ca")
+	)
 	(label "OUT_L"
 		(at 189.23 52.07 0)
 		(effects
@@ -20400,13 +20554,23 @@
 		)
 		(uuid "bb904977-f8ea-4809-975d-c60cacf83bef")
 	)
-	(label "KL30"
-		(at 30.48 242.57 180)
+	(label "KL15"
+		(at 93.98 245.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "bccb507a-b350-4e49-936f-4c2f8fe5b266")
+	)
+	(label "KL30"
+		(at 26.67 242.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "cdbc3a54-9f71-49ba-9982-4673968dc844")
 	)
@@ -20460,6 +20624,16 @@
 		)
 		(uuid "d84e8037-4531-4a94-9066-cfe1069cceae")
 	)
+	(label "KL15"
+		(at 26.67 257.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8647264-ec77-4f28-9751-7e485e71c2f9")
+	)
 	(label "DAC_FLT"
 		(at 113.03 99.06 180)
 		(effects
@@ -20491,27 +20665,27 @@
 		(uuid "e7554491-0b4d-4765-ba3c-42fae1974e99")
 	)
 	(label "L_IN"
-		(at 26.67 247.65 180)
+		(at 26.67 247.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "e764f878-60e4-4070-b2fe-439ed5d76f3f")
 	)
-	(label "DAC_MCLK_EN"
-		(at 113.03 124.46 180)
+	(label "BT_EN"
+		(at 398.78 214.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "f462c54f-4a80-4d80-9489-66ba3dc6f8e8")
+		(uuid "ed514336-9e9d-409b-931d-a5bb29f68682")
 	)
 	(label "~{BT_EN}"
-		(at 377.19 190.5 180)
+		(at 398.78 190.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21002,7 +21176,7 @@
 	)
 	(symbol
 		(lib_id "NRD_Fuse:SF-1206S050-2")
-		(at 39.37 242.57 180)
+		(at 49.53 242.57 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21012,7 +21186,7 @@
 		(dnp no)
 		(uuid "07b4e6f1-852c-4d92-9c28-45ae852e8118")
 		(property "Reference" "F1"
-			(at 37.592 240.538 0)
+			(at 47.752 240.538 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21022,7 +21196,7 @@
 			)
 		)
 		(property "Value" "SF-1206S050-2"
-			(at 31.115 240.284 90)
+			(at 41.275 240.284 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21033,7 +21207,7 @@
 			)
 		)
 		(property "Footprint" "NRD_Fuse:SF-1206S"
-			(at 30.988 240.284 90)
+			(at 41.148 240.284 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21044,7 +21218,7 @@
 			)
 		)
 		(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/Ds/SF-1206S.pdf"
-			(at 33.274 245.11 90)
+			(at 43.434 245.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21055,7 +21229,7 @@
 			)
 		)
 		(property "Description" "SMD Fuse 0.5A 63VDC"
-			(at 33.274 245.11 90)
+			(at 43.434 245.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21066,7 +21240,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-20"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21078,7 +21252,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "105"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21090,7 +21264,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "SF-1206S050-2"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21102,7 +21276,7 @@
 			)
 		)
 		(property "Manufacturer" "Bourns"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21114,7 +21288,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21126,7 +21300,7 @@
 			)
 		)
 		(property "Voltage [V]" "63"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21138,7 +21312,7 @@
 			)
 		)
 		(property "Rated Current [A]" "0.5"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21149,7 +21323,7 @@
 			)
 		)
 		(property "Rated Current" "0.5A"
-			(at 38.608 244.602 0)
+			(at 52.578 240.284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21159,7 +21333,7 @@
 			)
 		)
 		(property "Voltage" "63VDC"
-			(at 39.37 242.57 0)
+			(at 49.53 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21263,7 +21437,7 @@
 	)
 	(symbol
 		(lib_id "NRD_R_0603:RC0603FR-0714K3L")
-		(at 133.35 271.78 0)
+		(at 143.51 271.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21274,7 +21448,7 @@
 		(fields_autoplaced yes)
 		(uuid "0e5e3631-4abb-4980-aab0-258f5387eeaf")
 		(property "Reference" "R5"
-			(at 135.89 269.2399 0)
+			(at 146.05 269.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21285,7 +21459,7 @@
 			)
 		)
 		(property "Value" "14K3"
-			(at 135.89 271.7799 0)
+			(at 146.05 271.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21296,7 +21470,7 @@
 			)
 		)
 		(property "Footprint" "NRD_RES:R_0603"
-			(at 135.382 284.48 0)
+			(at 145.542 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21307,7 +21481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 271.78 0)
+			(at 143.51 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21318,7 +21492,7 @@
 			)
 		)
 		(property "Description" "RES 14K3 1% 0.1W 0603"
-			(at 135.382 284.48 0)
+			(at 145.542 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21329,7 +21503,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "RC0603FR-0714K3L"
-			(at 135.382 284.48 0)
+			(at 145.542 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21340,7 +21514,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "155"
-			(at 132.08 283.972 0)
+			(at 142.24 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21351,7 +21525,7 @@
 			)
 		)
 		(property "Voltage" "150V"
-			(at 125.476 283.718 0)
+			(at 135.636 283.718 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21362,7 +21536,7 @@
 			)
 		)
 		(property "Voltage [V]" "150"
-			(at 134.112 283.972 0)
+			(at 144.272 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21373,7 +21547,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 132.588 283.972 0)
+			(at 142.748 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21384,7 +21558,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 135.89 271.7799 0)
+			(at 146.05 271.7799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21396,7 +21570,7 @@
 			)
 		)
 		(property "Power [W]" "0.1"
-			(at 134.112 283.972 0)
+			(at 144.272 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21407,7 +21581,7 @@
 			)
 		)
 		(property "Power" "0.1W"
-			(at 135.89 274.3199 0)
+			(at 146.05 274.3199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21419,7 +21593,7 @@
 			)
 		)
 		(property "Rated Current [A]" ""
-			(at 134.112 283.972 0)
+			(at 144.272 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21430,7 +21604,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 134.112 283.972 0)
+			(at 144.272 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21441,7 +21615,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 135.89 274.3199 0)
+			(at 146.05 274.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21452,7 +21626,7 @@
 			)
 		)
 		(property "Tolerance [±%]" "1"
-			(at 134.112 283.972 0)
+			(at 144.272 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21463,7 +21637,7 @@
 			)
 		)
 		(property "Value [Ohm]" "14300"
-			(at 134.112 283.972 0)
+			(at 144.272 283.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21474,7 +21648,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 132.334 283.464 0)
+			(at 142.494 283.464 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21494,6 +21668,83 @@
 			(project "BT_Alpha"
 				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 384.81 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f8d241a-c250-4803-82a6-3e7cf5cd05dc")
+		(property "Reference" "#PWR062"
+			(at 384.81 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 384.556 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 384.81 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 384.81 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 384.81 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2feb133a-5719-46c0-aea7-a26ac673fcd7")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -21948,7 +22199,7 @@
 	)
 	(symbol
 		(lib_id "NRD_IC_DCDC:TLVM23615RDNR")
-		(at 107.95 252.73 0)
+		(at 118.11 252.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21958,7 +22209,7 @@
 		(dnp no)
 		(uuid "1549bba4-6d95-43ed-97b0-efc99db36fa6")
 		(property "Reference" "U4"
-			(at 96.52 238.506 0)
+			(at 106.68 238.506 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21968,7 +22219,7 @@
 			)
 		)
 		(property "Value" "TLVM23615RDNR"
-			(at 95.25 270.51 0)
+			(at 105.41 270.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21979,7 +22230,7 @@
 			)
 		)
 		(property "Footprint" "NRD_IC_DCDC:TxxM336x5"
-			(at 106.172 276.098 0)
+			(at 116.332 276.098 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21991,7 +22242,7 @@
 			)
 		)
 		(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/Ds/TLVM236xx.pdf"
-			(at 115.316 275.59 0)
+			(at 125.476 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22002,7 +22253,7 @@
 			)
 		)
 		(property "Description" "3V to 36V Input, 1V to 6V Output, 1.5A, Synchronous Buck Converter Power Module"
-			(at 115.316 275.59 0)
+			(at 125.476 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22013,7 +22264,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 107.95 252.73 0)
+			(at 118.11 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22024,7 +22275,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "TLVM23615RDNR"
-			(at 107.95 252.73 0)
+			(at 118.11 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22035,7 +22286,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "125"
-			(at 107.95 252.73 0)
+			(at 118.11 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22046,7 +22297,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-40"
-			(at 107.95 252.73 0)
+			(at 118.11 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22831,6 +23082,222 @@
 			(project "BT_Alpha"
 				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
 					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NRD_C_0603:CL10B104KB8NNNC")
+		(at 26.67 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "20265d00-f386-4e06-a420-8b20162ad3ae")
+		(property "Reference" "C39"
+			(at 29.21 262.8962 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 29.21 265.4362 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "NRD_CAP:C_0603"
+			(at 26.924 281.178 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP 100nF ±10% 50V X7R 0603"
+			(at 26.924 281.178 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 25.908 279.908 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL10B104KB8NNNC"
+			(at 26.924 281.178 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Operating Temperature [°C]" "125"
+			(at 25.4 280.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 29.21 267.9762 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage [V]" "50"
+			(at 21.59 283.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Operating Temperature [°C]" "-55"
+			(at 24.13 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 29.21 270.5162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "RoHS" "Yes"
+			(at 26.416 280.416 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 29.21 270.5162 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance [%]" "10"
+			(at 21.59 283.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 29.21 270.5162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value [F]" "1e-07"
+			(at 26.924 281.178 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "167b1f00-cbd8-467b-88a8-fc67d5c6944c")
+		)
+		(pin "2"
+			(uuid "c5d64ce7-e668-469b-a625-c1a8905afb55")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -24698,7 +25165,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 48.26 233.68 0)
+		(at 59.69 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24708,7 +25175,7 @@
 		(dnp no)
 		(uuid "37a2392a-7459-4fd7-907a-883bf80e40af")
 		(property "Reference" "#PWR086"
-			(at 48.26 237.49 0)
+			(at 59.69 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24719,7 +25186,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 48.006 229.108 0)
+			(at 59.436 229.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24729,7 +25196,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 233.68 0)
+			(at 59.69 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24740,7 +25207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 233.68 0)
+			(at 59.69 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24751,7 +25218,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 48.26 233.68 0)
+			(at 59.69 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25300,6 +25767,83 @@
 			(project "BT_Alpha"
 				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
 					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Ports:GND")
+		(at 48.26 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41de9b9e-1a67-405b-a214-91ec1ceaeb28")
+		(property "Reference" "#PWR058"
+			(at 48.26 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 48.26 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4515797c-bbb6-4951-8d04-0f2f87edcbc8")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -25929,6 +26473,247 @@
 		)
 	)
 	(symbol
+		(lib_id "Power_Ports:GND")
+		(at 38.1 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b2efa86-6070-4d76-848e-f324d9c90420")
+		(property "Reference" "#PWR070"
+			(at 38.1 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f449e69-79dd-42d1-a60a-3bf5412d0468")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NRD_MOSFET:BSS123")
+		(at 384.81 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bbf5dcd-1a25-4099-86d7-895630acf868")
+		(property "Reference" "Q3"
+			(at 388.62 220.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS123"
+			(at 387.096 226.568 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "NRD_MOSFET:BSS123"
+			(at 389.89 225.425 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/Ds/BSS123.pdf"
+			(at 389.89 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "MOSFET N-Channel 0.17A Id 100V Uds 2.0V Uth 10Ω RDSon"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Operating Temperature [°C]" "-55"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Operating Temperature [°C]" "150"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "BSS123"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS" "Yes"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "100V"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage [V]" "100"
+			(at 384.81 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "79d999db-8449-4186-a73d-96ef6afec119")
+		)
+		(pin "3"
+			(uuid "67f50ccf-d7fa-45ed-9462-38e146eb4838")
+		)
+		(pin "2"
+			(uuid "4b93c078-d6b5-433c-a7d7-7cc2118dca51")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "NRD_C_0603:0603YC103KAT2A")
 		(at 147.32 33.02 0)
 		(mirror y)
@@ -26148,7 +26933,7 @@
 	)
 	(symbol
 		(lib_id "NRD_C_1206:CL31B475KBHNNNE")
-		(at 48.26 265.43 0)
+		(at 59.69 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26159,7 +26944,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f0799de-83fb-4a63-be26-e1214f700a9b")
 		(property "Reference" "C17"
-			(at 50.8 261.6262 0)
+			(at 62.23 261.6262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26170,7 +26955,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 50.8 264.1662 0)
+			(at 62.23 264.1662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26181,7 +26966,7 @@
 			)
 		)
 		(property "Footprint" "NRD_CAP:C_1206"
-			(at 48.514 279.908 0)
+			(at 59.944 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26192,7 +26977,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 265.43 0)
+			(at 59.69 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26203,7 +26988,7 @@
 			)
 		)
 		(property "Description" "CAP 4.7uF ±10% 50V X7R 1206"
-			(at 48.514 279.908 0)
+			(at 59.944 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26214,7 +26999,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 47.498 278.638 0)
+			(at 58.928 278.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26225,7 +27010,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL31B475KBHNNNE"
-			(at 48.514 279.908 0)
+			(at 59.944 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26236,7 +27021,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "125"
-			(at 46.99 279.654 0)
+			(at 58.42 279.654 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26247,7 +27032,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 50.8 266.7062 0)
+			(at 62.23 266.7062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26258,7 +27043,7 @@
 			)
 		)
 		(property "Voltage [V]" "50"
-			(at 43.18 282.194 0)
+			(at 54.61 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26269,7 +27054,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 45.72 280.67 0)
+			(at 57.15 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26280,7 +27065,7 @@
 			)
 		)
 		(property "Package" "1206"
-			(at 50.8 266.7062 0)
+			(at 62.23 266.7062 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26292,7 +27077,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 48.006 279.146 0)
+			(at 59.436 279.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26303,7 +27088,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 50.546 267.97 0)
+			(at 61.976 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26315,7 +27100,7 @@
 			)
 		)
 		(property "Tolerance [%]" "10"
-			(at 43.18 282.194 0)
+			(at 54.61 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26326,7 +27111,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 50.8 269.2462 0)
+			(at 62.23 269.2462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26337,7 +27122,7 @@
 			)
 		)
 		(property "Value [F]" "4.7e-06"
-			(at 48.514 279.908 0)
+			(at 59.944 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26440,6 +27225,244 @@
 		)
 	)
 	(symbol
+		(lib_id "NRD_R_0603:RC0603FR-0721KL")
+		(at 48.26 265.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "505700f4-65d6-490e-ba3e-345f26e56731")
+		(property "Reference" "R33"
+			(at 50.8 262.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "21K"
+			(at 50.8 265.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "NRD_RES:R_0603"
+			(at 50.292 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 21K 1% 0.1W 0603"
+			(at 50.292 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC0603FR-0721KL"
+			(at 50.292 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Operating Temperature [°C]" "155"
+			(at 46.99 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "150V"
+			(at 40.386 277.368 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage [V]" "150"
+			(at 49.022 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Operating Temperature [°C]" "-55"
+			(at 47.498 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 50.8 265.4299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Power [W]" "0.1"
+			(at 49.022 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 50.8 266.6999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Rated Current [A]" ""
+			(at 49.022 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS" "Yes"
+			(at 49.022 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 50.8 267.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance [±%]" "1"
+			(at 49.022 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value [Ohm]" "21000"
+			(at 49.022 277.622 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 47.244 277.114 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7fe435d4-f88f-41d3-aba3-bfd2b69050ad")
+		)
+		(pin "1"
+			(uuid "26ea14fc-52b3-4b3f-9d8c-193343cd868f")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 387.35 39.37 0)
 		(unit 1)
@@ -26518,7 +27541,7 @@
 	)
 	(symbol
 		(lib_id "NRD_C_1210:CL32B105KAFNNNE")
-		(at 147.32 265.43 0)
+		(at 152.4 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26529,7 +27552,7 @@
 		(fields_autoplaced yes)
 		(uuid "50e474fc-25c0-4afd-a2ca-856a13b58bfe")
 		(property "Reference" "C24"
-			(at 149.86 260.3562 0)
+			(at 154.94 260.3562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26540,7 +27563,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 149.86 262.8962 0)
+			(at 154.94 262.8962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26551,7 +27574,7 @@
 			)
 		)
 		(property "Footprint" "NRD_CAP:C_1210"
-			(at 147.574 279.908 0)
+			(at 152.654 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26562,7 +27585,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 265.43 0)
+			(at 152.4 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26573,7 +27596,7 @@
 			)
 		)
 		(property "Description" "CAP 22uF ±10% 25V X7R 1210"
-			(at 147.574 279.908 0)
+			(at 152.654 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26584,7 +27607,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 146.558 278.638 0)
+			(at 151.638 278.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26595,7 +27618,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL32B105KAFNNNE"
-			(at 147.574 279.908 0)
+			(at 152.654 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26606,7 +27629,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "125"
-			(at 146.05 279.654 0)
+			(at 151.13 279.654 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26617,7 +27640,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 149.86 265.4362 0)
+			(at 154.94 265.4362 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26628,7 +27651,7 @@
 			)
 		)
 		(property "Voltage [V]" "25"
-			(at 142.24 282.194 0)
+			(at 147.32 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26639,7 +27662,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 144.78 280.67 0)
+			(at 149.86 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26650,7 +27673,7 @@
 			)
 		)
 		(property "Package" "1210"
-			(at 149.86 267.9762 0)
+			(at 154.94 267.9762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26661,7 +27684,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 147.066 279.146 0)
+			(at 152.146 279.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26672,7 +27695,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 149.86 269.2462 0)
+			(at 154.94 269.2462 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26684,7 +27707,7 @@
 			)
 		)
 		(property "Tolerance [%]" "10"
-			(at 142.24 282.194 0)
+			(at 147.32 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26695,7 +27718,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 149.86 270.5162 0)
+			(at 154.94 270.5162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26706,7 +27729,7 @@
 			)
 		)
 		(property "Value [F]" "2.2e-05"
-			(at 147.574 279.908 0)
+			(at 152.654 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27040,6 +28063,83 @@
 			(project "BT_Alpha"
 				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Ports:GND")
+		(at 26.67 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57982a58-0ef8-43ba-b353-79618e7affdf")
+		(property "Reference" "#PWR073"
+			(at 26.67 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 26.67 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 26.67 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "344436a5-3fc2-4676-90bb-c6b1c1d9071b")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -27532,7 +28632,7 @@
 	)
 	(symbol
 		(lib_id "NRD_R_0603:RC0603FR-0734KL")
-		(at 133.35 259.08 0)
+		(at 143.51 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27543,7 +28643,7 @@
 		(fields_autoplaced yes)
 		(uuid "6093ecbb-d92c-4f5a-b28e-d4d124a4f9e3")
 		(property "Reference" "R2"
-			(at 135.89 256.5399 0)
+			(at 146.05 256.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27554,7 +28654,7 @@
 			)
 		)
 		(property "Value" "34K"
-			(at 135.89 259.0799 0)
+			(at 146.05 259.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27565,7 +28665,7 @@
 			)
 		)
 		(property "Footprint" "NRD_RES:R_0603"
-			(at 135.382 271.78 0)
+			(at 145.542 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27576,7 +28676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 259.08 0)
+			(at 143.51 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27587,7 +28687,7 @@
 			)
 		)
 		(property "Description" "RES 34K 1% 0.1W 0603"
-			(at 135.382 271.78 0)
+			(at 145.542 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27598,7 +28698,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "RC0603FR-0734KL"
-			(at 135.382 271.78 0)
+			(at 145.542 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27609,7 +28709,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "155"
-			(at 132.08 271.272 0)
+			(at 142.24 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27620,7 +28720,7 @@
 			)
 		)
 		(property "Voltage" "150V"
-			(at 125.476 271.018 0)
+			(at 135.636 271.018 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27631,7 +28731,7 @@
 			)
 		)
 		(property "Voltage [V]" "150"
-			(at 134.112 271.272 0)
+			(at 144.272 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27642,7 +28742,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 132.588 271.272 0)
+			(at 142.748 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27653,7 +28753,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 135.89 259.0799 0)
+			(at 146.05 259.0799 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27665,7 +28765,7 @@
 			)
 		)
 		(property "Power [W]" "0.1"
-			(at 134.112 271.272 0)
+			(at 144.272 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27676,7 +28776,7 @@
 			)
 		)
 		(property "Power" "0.1W"
-			(at 135.89 261.6199 0)
+			(at 146.05 261.6199 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27688,7 +28788,7 @@
 			)
 		)
 		(property "Rated Current [A]" ""
-			(at 134.112 271.272 0)
+			(at 144.272 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27699,7 +28799,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 134.112 271.272 0)
+			(at 144.272 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27710,7 +28810,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 135.89 261.6199 0)
+			(at 146.05 261.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27721,7 +28821,7 @@
 			)
 		)
 		(property "Tolerance [±%]" "1"
-			(at 134.112 271.272 0)
+			(at 144.272 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27732,7 +28832,7 @@
 			)
 		)
 		(property "Value [Ohm]" "34000"
-			(at 134.112 271.272 0)
+			(at 144.272 271.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27743,7 +28843,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 132.334 270.764 0)
+			(at 142.494 270.764 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27986,7 +29086,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 80.01 278.13 0)
+		(at 90.17 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27996,7 +29096,7 @@
 		(dnp no)
 		(uuid "624d9df9-02ad-44e8-80bc-d293e4922240")
 		(property "Reference" "#PWR047"
-			(at 80.01 284.48 0)
+			(at 90.17 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28007,7 +29107,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 80.01 280.67 0)
+			(at 90.17 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28017,7 +29117,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 278.13 0)
+			(at 90.17 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28028,7 +29128,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 278.13 0)
+			(at 90.17 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28039,7 +29139,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 80.01 278.13 0)
+			(at 90.17 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28965,7 +30065,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 327.66 205.74 0)
+		(at 327.66 229.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28975,7 +30075,7 @@
 		(dnp no)
 		(uuid "66cb490e-53ba-414b-915e-0f96efdafbb0")
 		(property "Reference" "#PWR026"
-			(at 327.66 212.09 0)
+			(at 327.66 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28986,7 +30086,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 327.66 208.534 0)
+			(at 327.66 232.664 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28996,7 +30096,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 327.66 205.74 0)
+			(at 327.66 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29007,7 +30107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 327.66 205.74 0)
+			(at 327.66 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29018,7 +30118,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 327.66 205.74 0)
+			(at 327.66 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33240,7 +34340,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 160.02 278.13 0)
+		(at 162.56 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33250,7 +34350,7 @@
 		(dnp no)
 		(uuid "95813054-ec18-4112-b1ed-0c020cb999ca")
 		(property "Reference" "#PWR052"
-			(at 160.02 284.48 0)
+			(at 162.56 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33261,7 +34361,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 280.67 0)
+			(at 162.56 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33271,7 +34371,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 278.13 0)
+			(at 162.56 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33282,7 +34382,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 278.13 0)
+			(at 162.56 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33293,7 +34393,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 278.13 0)
+			(at 162.56 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33438,7 +34538,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/Ds/TLVM236xx.pdf"
+		(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/ds/TLVM236xx.pdf"
 			(at 249.936 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -33449,7 +34549,7 @@
 				)
 			)
 		)
-		(property "Description" "3V to 36V Input, 1V to 6V Output, 1.5A, Synchronous Buck Converter Power Module"
+		(property "Description" "Buck Converter Power Module Synchronous 36V Uin 1.5A Io"
 			(at 249.936 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -33494,6 +34594,61 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-40"
+			(at 242.57 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Current" "1.5A"
+			(at 242.57 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rated Current [A]" "1.5"
+			(at 242.57 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS" "Yes"
+			(at 242.57 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage [V]" "36"
+			(at 242.57 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "36V"
 			(at 242.57 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -33983,8 +35138,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Ports:GND")
-		(at 69.85 278.13 0)
+		(lib_id "NRD_C_1206:CL31B475KBHNNNE")
+		(at 38.1 266.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33992,30 +35147,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9d3d169c-29d1-492a-94d0-aa62cfadf19a")
-		(property "Reference" "#PWR046"
-			(at 69.85 284.48 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "9c7f87d1-09fd-45d3-9e1c-399c0d7bc837")
+		(property "Reference" "C38"
+			(at 40.64 262.8962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 69.85 280.67 0)
+		(property "Value" "4.7uF"
+			(at 40.64 265.4362 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 69.85 278.13 0)
+		(property "Footprint" "NRD_CAP:C_1206"
+			(at 38.354 281.178 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34026,7 +35183,221 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 278.13 0)
+			(at 38.1 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP 4.7uF ±10% 50V X7R 1206"
+			(at 38.354 281.178 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 37.338 279.908 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL31B475KBHNNNE"
+			(at 38.354 281.178 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Operating Temperature [°C]" "125"
+			(at 36.83 280.924 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 40.64 267.9762 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage [V]" "50"
+			(at 33.02 283.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Operating Temperature [°C]" "-55"
+			(at 35.56 281.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 40.64 267.9762 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "RoHS" "Yes"
+			(at 37.846 280.416 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 40.386 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance [%]" "10"
+			(at 33.02 283.464 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 40.64 270.5162 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value [F]" "4.7e-06"
+			(at 38.354 281.178 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dc563a9c-9b91-4d91-8f75-090fbf2ced87")
+		)
+		(pin "1"
+			(uuid "79b8387c-d939-44bc-9879-5b36026ccb59")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Ports:GND")
+		(at 80.01 278.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d3d169c-29d1-492a-94d0-aa62cfadf19a")
+		(property "Reference" "#PWR046"
+			(at 80.01 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 80.01 280.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34037,7 +35408,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 69.85 278.13 0)
+			(at 80.01 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34061,7 +35432,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 133.35 278.13 0)
+		(at 143.51 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34071,7 +35442,7 @@
 		(dnp no)
 		(uuid "9ed8ff8d-d896-4f36-8a04-696d32b87319")
 		(property "Reference" "#PWR050"
-			(at 133.35 284.48 0)
+			(at 143.51 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34082,7 +35453,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 133.35 280.67 0)
+			(at 143.51 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34092,7 +35463,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 133.35 278.13 0)
+			(at 143.51 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34103,7 +35474,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 133.35 278.13 0)
+			(at 143.51 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34114,7 +35485,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 133.35 278.13 0)
+			(at 143.51 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34292,7 +35663,7 @@
 	)
 	(symbol
 		(lib_id "NRD_C_1206:CL31B475KBHNNNE")
-		(at 69.85 265.43 0)
+		(at 80.01 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34303,7 +35674,7 @@
 		(fields_autoplaced yes)
 		(uuid "a0dd220b-1ee1-4e23-9c6e-d06b69273736")
 		(property "Reference" "C23"
-			(at 72.39 261.6262 0)
+			(at 82.55 261.6262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34314,7 +35685,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 72.39 264.1662 0)
+			(at 82.55 264.1662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34325,7 +35696,7 @@
 			)
 		)
 		(property "Footprint" "NRD_CAP:C_1206"
-			(at 70.104 279.908 0)
+			(at 80.264 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34336,7 +35707,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 265.43 0)
+			(at 80.01 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34347,7 +35718,7 @@
 			)
 		)
 		(property "Description" "CAP 4.7uF ±10% 50V X7R 1206"
-			(at 70.104 279.908 0)
+			(at 80.264 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34358,7 +35729,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 69.088 278.638 0)
+			(at 79.248 278.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34369,7 +35740,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL31B475KBHNNNE"
-			(at 70.104 279.908 0)
+			(at 80.264 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34380,7 +35751,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "125"
-			(at 68.58 279.654 0)
+			(at 78.74 279.654 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34391,7 +35762,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 72.39 266.7062 0)
+			(at 82.55 266.7062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34402,7 +35773,7 @@
 			)
 		)
 		(property "Voltage [V]" "50"
-			(at 64.77 282.194 0)
+			(at 74.93 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34413,7 +35784,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 67.31 280.67 0)
+			(at 77.47 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34424,7 +35795,7 @@
 			)
 		)
 		(property "Package" "1206"
-			(at 72.39 266.7062 0)
+			(at 82.55 266.7062 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34436,7 +35807,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 69.596 279.146 0)
+			(at 79.756 279.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34447,7 +35818,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 72.39 267.9762 0)
+			(at 82.55 267.9762 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34459,7 +35830,7 @@
 			)
 		)
 		(property "Tolerance [%]" "10"
-			(at 64.77 282.194 0)
+			(at 74.93 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34470,7 +35841,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 72.39 269.2462 0)
+			(at 82.55 269.2462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34481,7 +35852,7 @@
 			)
 		)
 		(property "Value [F]" "4.7e-06"
-			(at 70.104 279.908 0)
+			(at 80.264 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34893,7 +36264,7 @@
 	)
 	(symbol
 		(lib_id "NRD_C_1210:CL32B105KAFNNNE")
-		(at 160.02 265.43 0)
+		(at 162.56 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -34904,7 +36275,7 @@
 		(fields_autoplaced yes)
 		(uuid "aca0b011-14f0-483c-aed2-2177b75ba7f7")
 		(property "Reference" "C25"
-			(at 162.56 260.3562 0)
+			(at 165.1 260.3562 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34915,7 +36286,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 162.56 262.8962 0)
+			(at 165.1 262.8962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34926,7 +36297,7 @@
 			)
 		)
 		(property "Footprint" "NRD_CAP:C_1210"
-			(at 160.274 279.908 0)
+			(at 162.814 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34937,7 +36308,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 265.43 0)
+			(at 162.56 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34948,7 +36319,7 @@
 			)
 		)
 		(property "Description" "CAP 22uF ±10% 25V X7R 1210"
-			(at 160.274 279.908 0)
+			(at 162.814 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34959,7 +36330,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 159.258 278.638 0)
+			(at 161.798 278.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34970,7 +36341,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL32B105KAFNNNE"
-			(at 160.274 279.908 0)
+			(at 162.814 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34981,7 +36352,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "125"
-			(at 158.75 279.654 0)
+			(at 161.29 279.654 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34992,7 +36363,7 @@
 			)
 		)
 		(property "Voltage" "25V"
-			(at 162.56 265.4362 0)
+			(at 165.1 265.4362 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35003,7 +36374,7 @@
 			)
 		)
 		(property "Voltage [V]" "25"
-			(at 154.94 282.194 0)
+			(at 157.48 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35014,7 +36385,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 157.48 280.67 0)
+			(at 160.02 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35025,7 +36396,7 @@
 			)
 		)
 		(property "Package" "1210"
-			(at 162.56 267.9762 0)
+			(at 165.1 267.9762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35036,7 +36407,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 159.766 279.146 0)
+			(at 162.306 279.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35047,7 +36418,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 162.56 269.2462 0)
+			(at 165.1 269.2462 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35059,7 +36430,7 @@
 			)
 		)
 		(property "Tolerance [%]" "10"
-			(at 154.94 282.194 0)
+			(at 157.48 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35070,7 +36441,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 162.56 270.5162 0)
+			(at 165.1 270.5162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35081,7 +36452,7 @@
 			)
 		)
 		(property "Value [F]" "2.2e-05"
-			(at 160.274 279.908 0)
+			(at 162.814 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35108,7 +36479,7 @@
 	)
 	(symbol
 		(lib_id "NRD_C_0603:CL10B104KB8NNNC")
-		(at 59.69 265.43 0)
+		(at 69.85 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35119,7 +36490,7 @@
 		(fields_autoplaced yes)
 		(uuid "acc2baeb-e7f5-4aaa-94d6-08366e1a129a")
 		(property "Reference" "C18"
-			(at 62.23 261.6262 0)
+			(at 72.39 261.6262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35130,7 +36501,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 62.23 264.1662 0)
+			(at 72.39 264.1662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35141,7 +36512,7 @@
 			)
 		)
 		(property "Footprint" "NRD_CAP:C_0603"
-			(at 59.944 279.908 0)
+			(at 70.104 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35152,7 +36523,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 265.43 0)
+			(at 69.85 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35163,7 +36534,7 @@
 			)
 		)
 		(property "Description" "CAP 100nF ±10% 50V X7R 0603"
-			(at 59.944 279.908 0)
+			(at 70.104 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35174,7 +36545,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 58.928 278.638 0)
+			(at 69.088 278.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35185,7 +36556,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL10B104KB8NNNC"
-			(at 59.944 279.908 0)
+			(at 70.104 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35196,7 +36567,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "125"
-			(at 58.42 279.654 0)
+			(at 68.58 279.654 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35207,7 +36578,7 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 62.23 266.7062 0)
+			(at 72.39 266.7062 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35218,7 +36589,7 @@
 			)
 		)
 		(property "Voltage [V]" "50"
-			(at 54.61 282.194 0)
+			(at 64.77 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35229,7 +36600,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 57.15 280.67 0)
+			(at 67.31 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35240,7 +36611,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 62.23 269.2462 0)
+			(at 72.39 269.2462 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35252,7 +36623,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 59.436 279.146 0)
+			(at 69.596 279.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35263,7 +36634,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 62.23 269.2462 0)
+			(at 72.39 269.2462 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35275,7 +36646,7 @@
 			)
 		)
 		(property "Tolerance [%]" "10"
-			(at 54.61 282.194 0)
+			(at 64.77 282.194 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35286,7 +36657,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 62.23 269.2462 0)
+			(at 72.39 269.2462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35297,7 +36668,7 @@
 			)
 		)
 		(property "Value [F]" "1e-07"
-			(at 59.944 279.908 0)
+			(at 70.104 279.908 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35639,7 +37010,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 90.17 278.13 0)
+		(at 100.33 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35649,7 +37020,7 @@
 		(dnp no)
 		(uuid "afe282f1-670a-4e6a-9be4-f0d3f341bfb2")
 		(property "Reference" "#PWR048"
-			(at 90.17 284.48 0)
+			(at 100.33 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35660,7 +37031,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 90.17 280.67 0)
+			(at 100.33 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35670,7 +37041,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 278.13 0)
+			(at 100.33 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35681,7 +37052,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 278.13 0)
+			(at 100.33 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35692,7 +37063,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 90.17 278.13 0)
+			(at 100.33 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35813,7 +37184,7 @@
 			)
 		)
 		(property "Value" "S6B-PH-K-S"
-			(at 21.59 258.318 0)
+			(at 19.304 261.112 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36008,6 +37379,83 @@
 			(project "BT_Alpha"
 				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
 					(reference "M2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Ports:GND")
+		(at 384.81 229.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb2ab97f-0646-40a7-937f-412409893402")
+		(property "Reference" "#PWR040"
+			(at 384.81 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 384.81 232.664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 384.81 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 384.81 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 384.81 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89e6d3a5-0d80-45c1-b5d1-dd7a3cb8ea82")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -36225,6 +37673,244 @@
 			(project "BT_Alpha"
 				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "NRD_R_0603:RC0603FR-0710KL")
+		(at 384.81 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c27794cb-02bd-4ef8-8427-20a3864b8593")
+		(property "Reference" "R35"
+			(at 387.35 203.1999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 387.35 205.7399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "NRD_RES:R_0603"
+			(at 386.842 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 384.81 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 10K 1% 0.1W 0603"
+			(at 386.842 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "RC0603FR-0710KL"
+			(at 386.842 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Maximum Operating Temperature [°C]" "155"
+			(at 383.54 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "150V"
+			(at 376.936 217.678 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage [V]" "150"
+			(at 385.572 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Minimum Operating Temperature [°C]" "-55"
+			(at 384.048 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 387.35 208.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Power [W]" "0.1"
+			(at 385.572 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 387.35 208.2799 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Rated Current [A]" ""
+			(at 385.572 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RoHS" "Yes"
+			(at 385.572 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 387.35 210.8199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance [±%]" "1"
+			(at 385.572 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value [Ohm]" "10000"
+			(at 385.572 217.932 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 383.794 217.424 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c401ec2a-6964-4d58-a187-dc7b03c5dbbd")
+		)
+		(pin "1"
+			(uuid "6feb1ed6-ef4f-42bc-bb6c-9b8754025110")
+		)
+		(instances
+			(project "BT_Alpha"
+				(path "/2a39086a-f2b2-4072-a3e4-22a9fe5f90b0"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -38360,7 +40046,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 59.69 278.13 0)
+		(at 69.85 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38370,7 +40056,7 @@
 		(dnp no)
 		(uuid "d76ff2a1-7338-4e8b-b72d-8107833436a0")
 		(property "Reference" "#PWR045"
-			(at 59.69 284.48 0)
+			(at 69.85 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38381,7 +40067,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 59.69 280.67 0)
+			(at 69.85 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38391,7 +40077,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 278.13 0)
+			(at 69.85 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38402,7 +40088,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 278.13 0)
+			(at 69.85 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38413,7 +40099,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 59.69 278.13 0)
+			(at 69.85 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38437,7 +40123,7 @@
 	)
 	(symbol
 		(lib_id "NRD_R_0603:RC0603FR-0710KL")
-		(at 80.01 265.43 0)
+		(at 90.17 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -38448,7 +40134,7 @@
 		(fields_autoplaced yes)
 		(uuid "d78e16de-2ac9-4ee7-b7ae-2c2de4660932")
 		(property "Reference" "R18"
-			(at 82.55 262.8899 0)
+			(at 92.71 262.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38459,7 +40145,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 82.55 265.4299 0)
+			(at 92.71 265.4299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38470,7 +40156,7 @@
 			)
 		)
 		(property "Footprint" "NRD_RES:R_0603"
-			(at 82.042 278.13 0)
+			(at 92.202 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38481,7 +40167,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 265.43 0)
+			(at 90.17 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38492,7 +40178,7 @@
 			)
 		)
 		(property "Description" "RES 10K 1% 0.1W 0603"
-			(at 82.042 278.13 0)
+			(at 92.202 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38503,7 +40189,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "RC0603FR-0710KL"
-			(at 82.042 278.13 0)
+			(at 92.202 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38514,7 +40200,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "155"
-			(at 78.74 277.622 0)
+			(at 88.9 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38525,7 +40211,7 @@
 			)
 		)
 		(property "Voltage" "150V"
-			(at 72.136 277.368 0)
+			(at 82.296 277.368 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38536,7 +40222,7 @@
 			)
 		)
 		(property "Voltage [V]" "150"
-			(at 80.772 277.622 0)
+			(at 90.932 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38547,7 +40233,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-55"
-			(at 79.248 277.622 0)
+			(at 89.408 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38558,7 +40244,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 82.55 267.9699 0)
+			(at 92.71 267.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38569,7 +40255,7 @@
 			)
 		)
 		(property "Power [W]" "0.1"
-			(at 80.772 277.622 0)
+			(at 90.932 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38580,7 +40266,7 @@
 			)
 		)
 		(property "Power" "0.1W"
-			(at 82.55 267.9699 0)
+			(at 92.71 267.9699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38592,7 +40278,7 @@
 			)
 		)
 		(property "Rated Current [A]" ""
-			(at 80.772 277.622 0)
+			(at 90.932 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38603,7 +40289,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 80.772 277.622 0)
+			(at 90.932 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38614,7 +40300,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 82.55 270.5099 0)
+			(at 92.71 270.5099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38626,7 +40312,7 @@
 			)
 		)
 		(property "Tolerance [±%]" "1"
-			(at 80.772 277.622 0)
+			(at 90.932 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38637,7 +40323,7 @@
 			)
 		)
 		(property "Value [Ohm]" "10000"
-			(at 80.772 277.622 0)
+			(at 90.932 277.622 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38648,7 +40334,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 78.994 277.114 0)
+			(at 89.154 277.114 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39793,7 +41479,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 361.95 205.74 0)
+		(at 361.95 229.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39803,7 +41489,7 @@
 		(dnp no)
 		(uuid "ed299844-8a7b-4f36-a898-4d1d5282eb12")
 		(property "Reference" "#PWR035"
-			(at 361.95 212.09 0)
+			(at 361.95 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39814,7 +41500,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 361.95 208.534 0)
+			(at 361.95 232.664 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39824,7 +41510,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 361.95 205.74 0)
+			(at 361.95 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39835,7 +41521,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 361.95 205.74 0)
+			(at 361.95 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39846,7 +41532,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 361.95 205.74 0)
+			(at 361.95 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39870,7 +41556,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 147.32 278.13 0)
+		(at 152.4 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39880,7 +41566,7 @@
 		(dnp no)
 		(uuid "edf28531-bc9d-4157-bea1-831f3365ddad")
 		(property "Reference" "#PWR051"
-			(at 147.32 284.48 0)
+			(at 152.4 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39891,7 +41577,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 280.67 0)
+			(at 152.4 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39901,7 +41587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 278.13 0)
+			(at 152.4 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39912,7 +41598,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 278.13 0)
+			(at 152.4 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39923,7 +41609,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 278.13 0)
+			(at 152.4 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39947,7 +41633,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 160.02 233.68 0)
+		(at 162.56 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39957,7 +41643,7 @@
 		(dnp no)
 		(uuid "ef81a822-a451-4f07-b2c1-511758025401")
 		(property "Reference" "#PWR084"
-			(at 160.02 237.49 0)
+			(at 162.56 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39968,7 +41654,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 159.766 229.108 0)
+			(at 162.306 229.108 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39978,7 +41664,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 233.68 0)
+			(at 162.56 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39989,7 +41675,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 233.68 0)
+			(at 162.56 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40000,7 +41686,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 160.02 233.68 0)
+			(at 162.56 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40240,7 +41926,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 33.02 278.13 0)
+		(at 55.88 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40250,7 +41936,7 @@
 		(dnp no)
 		(uuid "f3a29ca6-b630-4945-8568-1ba264096ed6")
 		(property "Reference" "#PWR043"
-			(at 33.02 284.48 0)
+			(at 55.88 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40261,7 +41947,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 280.67 0)
+			(at 55.88 280.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40271,7 +41957,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 278.13 0)
+			(at 55.88 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40282,7 +41968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 278.13 0)
+			(at 55.88 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40293,7 +41979,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 278.13 0)
+			(at 55.88 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40394,7 +42080,7 @@
 	)
 	(symbol
 		(lib_id "Power_Ports:GND")
-		(at 48.26 278.13 0)
+		(at 59.69 278.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40404,7 +42090,7 @@
 		(dnp no)
 		(uuid "f6e209cd-16ce-4363-8947-5d69a69c6cba")
 		(property "Reference" "#PWR044"
-			(at 48.26 284.48 0)
+			(at 59.69 284.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40415,7 +42101,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.482 280.924 0)
+			(at 57.912 280.924 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40426,7 +42112,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 278.13 0)
+			(at 59.69 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40437,7 +42123,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 278.13 0)
+			(at 59.69 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40448,7 +42134,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 48.26 278.13 0)
+			(at 59.69 278.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

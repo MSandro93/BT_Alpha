@@ -80,6 +80,10 @@
         [
           "courtyards_overlap|172376982|110232231|7381e4e0-21d0-4b4a-88e4-84d85f1c12cf|a309d9fc-65c0-4ea0-811c-1bd1b09c1620",
           "not critical. No other option here"
+        ],
+        [
+          "lib_footprint_mismatch|137490000|83235000|55f02f5b-a20f-44d7-aedf-cf60e3674ddb|00000000-0000-0000-0000-000000000000",
+          "Moved pin 1 marker on Silkscreen layer"
         ]
       ],
       "meta": {

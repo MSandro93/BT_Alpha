@@ -210,7 +210,7 @@
 				)
 				(uuid "f43cab3c-0de2-4d4e-b04a-d2fb0cede2b7")
 			)
-			(table_cell ""
+			(table_cell "connected ENs of DC/DCs to KL15; Made BT_EN output Open-Drain"
 				(exclude_from_sim no)
 				(at 41.91 41.91 0)
 				(size 204.47 2.54)
@@ -223,11 +223,11 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify left)
 				)
 				(uuid "4cfc8851-88fb-4cf1-8087-576c32afc178")
 			)
-			(table_cell ""
+			(table_cell "20.10.2026"
 				(exclude_from_sim no)
 				(at 246.38 41.91 0)
 				(size 20.32 2.54)
@@ -240,7 +240,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 				(uuid "56526f76-1b86-4a46-98f8-dfead8bd500f")
 			)
