@@ -30,12 +30,13 @@
 #define REV 32
 #define LED 33
 #define BT_EN 26
-#define DAC_MCLK_EN 34
+//#define DAC_MCLK_EN 34
 #define DAC_MUTEn 23
 #define DAC_DMP 22
 #define DAC_FMT 21
 #define DAC_FLT 18
-#define MCLK 16
+//#define MCLK 16
+#define MCLK 0
 
 I2SStream i2s;
 BluetoothA2DPSink a2dp_sink(i2s);
