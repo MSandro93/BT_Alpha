@@ -902,7 +902,7 @@
         "uuid": "5673ffc9-b4a9-4811-82f7-ecf40ba534f4"
       }
     ],
-    "used_designators": "J1-2,M4,R1,R4",
+    "used_designators": "#PWR13,#PWR22-23,#PWR25,#PWR30,#PWR62,#PWR76,C14,J1-2,M4,R1,R4,R45-56,U7",
     "variants": []
   },
   "sheets": [
