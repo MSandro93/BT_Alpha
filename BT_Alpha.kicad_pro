@@ -603,7 +603,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "./BT_Alpha_Dimensions.pdf",
+      "plot": "./Gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
