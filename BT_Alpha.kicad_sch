@@ -17998,7 +17998,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 119.38) (xy 222.25 119.38)
+			(xy 212.09 119.38) (xy 220.98 119.38)
 		)
 		(stroke
 			(width 0)
@@ -19534,7 +19534,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 121.92) (xy 222.25 121.92)
+			(xy 212.09 121.92) (xy 220.98 121.92)
 		)
 		(stroke
 			(width 0)
@@ -19594,7 +19594,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 127) (xy 222.25 127)
+			(xy 212.09 127) (xy 220.98 127)
 		)
 		(stroke
 			(width 0)
@@ -20125,7 +20125,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 124.46) (xy 222.25 124.46)
+			(xy 212.09 124.46) (xy 220.98 124.46)
 		)
 		(stroke
 			(width 0)
@@ -20237,7 +20237,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 116.84) (xy 222.25 116.84)
+			(xy 212.09 116.84) (xy 220.98 116.84)
 		)
 		(stroke
 			(width 0)
@@ -20981,7 +20981,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 129.54) (xy 222.25 129.54)
+			(xy 212.09 129.54) (xy 220.98 129.54)
 		)
 		(stroke
 			(width 0)
@@ -22055,7 +22055,7 @@
 		(uuid "4fc11274-0ceb-482e-88e5-3397030a70de")
 	)
 	(label "KW3_TTL"
-		(at 213.36 124.46 0)
+		(at 212.09 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22125,7 +22125,7 @@
 		(uuid "6c3a0cac-c6f6-4c64-81ec-47cc719b417b")
 	)
 	(label "~{BT_EN}"
-		(at 213.36 129.54 0)
+		(at 212.09 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22235,7 +22235,7 @@
 		(uuid "a6e26540-5ba0-4919-8299-212766a98030")
 	)
 	(label "LED"
-		(at 213.36 116.84 0)
+		(at 212.09 116.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22355,7 +22355,7 @@
 		(uuid "d8647264-ec77-4f28-9751-7e485e71c2f9")
 	)
 	(label "KR3_TTL"
-		(at 213.36 119.38 0)
+		(at 212.09 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22395,7 +22395,7 @@
 		(uuid "e764f878-60e4-4070-b2fe-439ed5d76f3f")
 	)
 	(label "KR4_TTL"
-		(at 213.36 121.92 0)
+		(at 212.09 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22415,7 +22415,7 @@
 		(uuid "f488f4ed-17c9-49b4-bc5b-96a6ab6c59ff")
 	)
 	(label "KR2_TTL"
-		(at 213.36 127 0)
+		(at 212.09 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -37773,7 +37773,7 @@
 	(symbol
 		(lib_name "S6B-PH-K-S_1")
 		(lib_id "NRD_CON:S6B-PH-K-S")
-		(at 223.52 121.92 0)
+		(at 222.25 121.92 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -37784,7 +37784,7 @@
 		(dnp no)
 		(uuid "af77be14-f506-47d9-b248-8077b99727e8")
 		(property "Reference" "J2"
-			(at 226.568 114.3 0)
+			(at 225.298 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37794,7 +37794,7 @@
 			)
 		)
 		(property "Value" "S6B-PH-K-S"
-			(at 231.648 132.334 0)
+			(at 230.378 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37804,7 +37804,7 @@
 			)
 		)
 		(property "Footprint" "NRD_CON:S6B-PH-K-S"
-			(at 227.33 121.92 0)
+			(at 226.06 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37815,7 +37815,7 @@
 			)
 		)
 		(property "Datasheet" "${NERDTRONIX_COMPONENTS_DIR}/Ds/JST_PH_Series.pdf"
-			(at 223.52 121.92 0)
+			(at 222.25 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37826,7 +37826,7 @@
 			)
 		)
 		(property "Description" "JST PH Series 01x06 Angled THT"
-			(at 227.33 121.92 0)
+			(at 226.06 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37837,7 +37837,7 @@
 			)
 		)
 		(property "Minimum Operating Temperature [°C]" "-25"
-			(at 223.52 121.92 0)
+			(at 222.25 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37848,7 +37848,7 @@
 			)
 		)
 		(property "Maximum Operating Temperature [°C]" "85"
-			(at 223.52 121.92 0)
+			(at 222.25 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37859,7 +37859,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "S6B-PH-K-S"
-			(at 223.52 121.92 0)
+			(at 222.25 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37870,7 +37870,7 @@
 			)
 		)
 		(property "Manufacturer" "JST"
-			(at 223.52 121.92 0)
+			(at 222.25 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37881,7 +37881,7 @@
 			)
 		)
 		(property "RoHS" "Yes"
-			(at 223.52 121.92 0)
+			(at 222.25 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
