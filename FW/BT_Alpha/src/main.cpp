@@ -26,16 +26,18 @@
 #include "BluetoothA2DPSink.h"
 #include "AudioTools.h"
 
-#define FWD 27
-#define REV 32
+//keyboard
+#define KR2 32
+#define KR3 27
+#define KR4 35
+#define KW3 34
+//
 #define LED 33
-#define BT_EN 26
-//#define DAC_MCLK_EN 34
+#define BT_EN_n 26
 #define DAC_MUTEn 23
 #define DAC_DMP 22
 #define DAC_FMT 21
 #define DAC_FLT 18
-//#define MCLK 16
 #define MCLK 0
 
 I2SStream i2s;
@@ -47,16 +49,24 @@ int switched_to_BT = 0;
 
 void GPIO_Init()
 {
-  pinMode(FWD, INPUT);
-  pinMode(REV, INPUT);
+  //keyboard
+  pinMode(KW3, INPUT);
+  pinMode(KR2, INPUT);
+  pinMode(KR3, INPUT);
+  pinMode(KR4, INPUT);
+  //
   pinMode(LED, OUTPUT);
-  pinMode(BT_EN, OUTPUT);
+  pinMode(BT_EN_n, OUTPUT);
   pinMode(DAC_DMP, OUTPUT);
   pinMode(DAC_FMT, OUTPUT);
   pinMode(DAC_MUTEn, OUTPUT);
   pinMode(DAC_FLT, OUTPUT);
 }
 
+void pressed_ISR()
+{
+  //todo: evaluate pin states and kick FSM
+}
 
 void setup()
 {
@@ -66,6 +76,8 @@ void setup()
 
   Serial.begin(115200);
   GPIO_Init();
+
+  attachInterrupt(digitalPinToInterrupt(KW3), pressed_ISR, FALLING);
 
   auto cfg = i2s.defaultConfig();
   cfg.pin_bck = 19;
@@ -100,84 +112,17 @@ void setState(int s_)
 
 void loop()
 {
-  switch(state)
-  {
-    case 0: //idle
-    {
-      if((digitalRead(REV) == 1)  && (digitalRead(FWD) == 0))
-      {
-        setState(1);
-      }
-      else if((digitalRead(FWD) == 1) && (digitalRead(REV) == 0))
-      {
-        setState(2);
-      }
-      break;
-    }
-
-    case 1: //is holded left
-    {
-      timer_cnt++;
-
-      if(timer_cnt >= 40) // was pressed long
-        {
-          if(switched_to_BT == 0) //currently switched to normal radio
-          {
-            switched_to_BT = 1;
-            digitalWrite(BT_EN, 1);      
-            digitalWrite(LED, 1);    
-            a2dp_sink.start("BT Alpha");
-            digitalWrite(DAC_MUTEn, 1); //unmute
-            setState(3);
-          }
-          else
-          {
-            digitalWrite(DAC_MUTEn, 0);  //mute
-            switched_to_BT = 0;
-            digitalWrite(BT_EN, 0);
-            a2dp_sink.disconnect();
-            digitalWrite(LED, 0);
-            setState(3);
-          }
-          timer_cnt = 0;
-          break;
-        }
-
-      else if((digitalRead(REV)) == 1 && (digitalRead(FWD) == 1)) 
-      {
-        if (a2dp_sink.is_connected() == true) // was pressed short
-        {
+/*
+          a2dp_sink.start("BT Alpha");
+          a2dp_sink.stop();
+          switched_to_BT = 0;
+          digitalWrite(BT_EN_n, 0);
+          a2dp_sink.disconnect();
+          digitalWrite(LED, 0);
           a2dp_sink.previous();
-          setState(0);
-          Serial.print("a");
-        }    
-        break;
-      }
-    }
-
-
-    case 2:  //next
-    {
-      if((digitalRead(REV)) == 1 && (digitalRead(FWD) == 1))
-      {
-        if (a2dp_sink.is_connected() == true)
-        {
           a2dp_sink.next();
           setState(0);
-        }
-      }
-      break;
-    }
-
-    case 3:
-    {
-      if((digitalRead(REV)) == 1 && (digitalRead(FWD) == 1))
-      {
-        setState(0);
-      }
-      break;
-    }
-  }
+*/
 
   delay(50);
 }

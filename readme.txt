@@ -1,0 +1,2 @@
+Revision A was build for the origonal blaupunkt alpa radio of a golf 4 from 1999.
+Revision B was madified for a Philips 22RC329-89. reading of keyboard inputs to rewind anf forward, as well as witching between FM and bluetooth mode. "signale.jpg" shows the signal patterns of the keybaord lines. Signal names are derived from the manual of the radio ("Philips_22RC329_89.pdf")
